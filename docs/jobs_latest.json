@@ -1,33 +1,13 @@
 [
   {
-    "title": "Senior IT Security Architect",
+    "title": "Senior Security Engineer – Kubernetes & Cloud Native (Project Sylva)",
     "company": "Orange",
-    "location": "MALMÖ, UN SPECIFIED, SWEDEN",
-    "country": "SE",
+    "location": "BUCUREȘTI, UN SPECIFIED, ROMANIA",
+    "country": "RO",
     "remote": "No",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-04",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-7781492"
-  },
-  {
-    "title": "Junior DevSecOps Consultant (all genders)",
-    "company": "Orange",
-    "location": "MÜNCHEN, UN SPECIFIED, GERMANY",
-    "country": "DE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-04",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8235391"
-  },
-  {
-    "title": "Ingénieur DevSecOps Privileged Acces Management (PAM) F/H",
-    "company": "Orange",
-    "location": "STRASBOURG, UN SPECIFIED, FRANCE",
-    "country": "FR",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-04",
-    "apply_url": "https://orange.jobs/gb/en/job/CTS-2026-56067"
+    "posted_date": "2026-12-05",
+    "apply_url": "https://orange.jobs/gb/en/job/ERC-605585-20136094"
   },
   {
     "title": "Information Security Engineer",
@@ -36,18 +16,548 @@
     "country": "RO",
     "remote": "No",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-04",
+    "posted_date": "2026-12-05",
     "apply_url": "https://orange.jobs/gb/en/job/ERC-602488-20136094"
   },
   {
-    "title": "Senior Security Engineer – Kubernetes & Cloud Native (Project Sylva)",
+    "title": "Ingénieur DevSecOps Privileged Acces Management (PAM) F/H",
     "company": "Orange",
-    "location": "BUCUREȘTI, UN SPECIFIED, ROMANIA",
-    "country": "RO",
+    "location": "STRASBOURG, UN SPECIFIED, FRANCE",
+    "country": "FR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://orange.jobs/gb/en/job/CTS-2026-56067"
+  },
+  {
+    "title": "Senior AI-Native Security Engineer",
+    "company": "ZILO",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/0xEPPe/jobs/senior-ai-native-security-engineer_london_u2ubfnas"
+  },
+  {
+    "title": "Senior Cybersecurity Engineer",
+    "company": "Workday",
+    "location": "Ireland",
+    "country": "IE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-cybersecurity-engineer_ie_ihsuxre6"
+  },
+  {
+    "title": "Security Engineering Manager",
+    "company": "Tenable",
+    "location": "Berlin, Germany",
+    "country": "DE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/Lf3Ias/jobs/security-engineering-manager_berlin_sqjenwp7"
+  },
+  {
+    "title": "Principal Security Architect",
+    "company": "Mozilla",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/RLuq6p/jobs/principal-security-architect_london_4uzgnxdd"
+  },
+  {
+    "title": "Principal Security Architect",
+    "company": "Mozilla",
+    "location": "Paris, France",
+    "country": "FR",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/RLuq6p/jobs/principal-security-architect_paris_3ltjze2b"
+  },
+  {
+    "title": "Senior Security Engineer (Vulnerability Management & Remediation)",
+    "company": "Feeld",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/BWvs5O/jobs/senior-security-engineer-vulnerability-management-remediation_london_xqw4yw6i"
+  },
+  {
+    "title": "Senior Security Engineer (Cloud Security)",
+    "company": "CoreWeave",
+    "location": "Livingston, United Kingdom",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/k6lvfl/jobs/senior-security-engineer-cloud-security_livingston_ix4l3n3y"
+  },
+  {
+    "title": "Senior Manager of Vulnerability Management",
+    "company": "Cloudflare",
+    "location": "United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/n4VFga/jobs/senior-manager-of-vulnerability-management_gb_dgy66wvb"
+  },
+  {
+    "title": "Senior Director of Security Engineering (PSIRT)",
+    "company": "Cloudflare",
+    "location": "United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/n4VFga/jobs/senior-director-of-security-engineering-psirt_gb_ohxkyrgh"
+  },
+  {
+    "title": "Junior DevSecOps Consultant (all genders)",
+    "company": "Orange",
+    "location": "MÜNCHEN, UN SPECIFIED, GERMANY",
+    "country": "DE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8235391"
+  },
+  {
+    "title": "Senior IT Security Architect",
+    "company": "Orange",
+    "location": "MALMÖ, UN SPECIFIED, SWEDEN",
+    "country": "SE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-7781492"
+  },
+  {
+    "title": "Member of Technical Staff - Infrastructure Security",
+    "company": "Black Forest Labs",
+    "location": "Zürich, CHE; Berlin, DEU; Munich, Bavaria, DEU; Amsterdam, NLD; Frankfurt am Main, Hessen, DEU; Paris, Île-de-France, FRA; London, Greater London, England, GBR; Freiburg im Breisgau, Baden-Württemberg, DEU",
+    "country": "CH",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://builtin.com/job/member-technical-staff-infrastructure-security/12895866"
+  },
+  {
+    "title": "Senior IT Security Engineer",
+    "company": "Stanford Health Care",
+    "location": "CA",
+    "country": "CA",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-05",
+    "apply_url": "https://builtin.com/job/senior-it-security-engineer/12899083"
+  },
+  {
+    "title": "Information Security Engineer",
+    "company": "Zscaler",
+    "location": "Remote - Costa Rica",
+    "country": "CR",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5314190007"
+  },
+  {
+    "title": "Senior OT Cybersecurity Engineer",
+    "company": "Critical Software",
+    "location": "Portugal, PT",
+    "country": "PT",
     "remote": "No",
     "visa": "Not mentioned",
     "posted_date": "2026-12-04",
-    "apply_url": "https://orange.jobs/gb/en/job/ERC-605585-20136094"
+    "apply_url": "https://critical-software.breezy.hr/p/bcacfab0c2e301-senior-ot-cybersecurity-engineer"
+  },
+  {
+    "title": "VP, Head of DevSecOps",
+    "company": "Sitetracker",
+    "location": "London",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/sitetracker/3d12401e-0f3c-41b8-9170-a9871e9a400f/apply"
+  },
+  {
+    "title": "Consultant Data - DevSecOps - AgentOps H/F",
+    "company": "Atos",
+    "location": "Bordeaux, Nouvelle-Aquitaine, France",
+    "country": "FR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/bKGYqPm/jobs/consultant-data-devsecops-agentops-h-f_bordeaux"
+  },
+  {
+    "title": "Fire & Security Engineer",
+    "company": "Integral",
+    "location": "Birmingham, GB",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://hallandkay.breezy.hr/p/522cc81f354f01-fire-security-engineer"
+  },
+  {
+    "title": "DevSecOps Engineer",
+    "company": "Reapit",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://reapitcareers.reapit.com/jobs/8844784-devsecops-engineer"
+  },
+  {
+    "title": "Security Engineer",
+    "company": "Everpure",
+    "location": "Prague, Czech Republic",
+    "country": "CZ",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8420466"
+  },
+  {
+    "title": "Product Security Engineer",
+    "company": "Everpure",
+    "location": "Prague, Czech Republic",
+    "country": "CZ",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8420470"
+  },
+  {
+    "title": "Security Architecture Consultant (Cryptography & Quantum Security)",
+    "company": "PA Consulting",
+    "location": "London, gb",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.smartrecruiters.com/PAConsulting/744000165262444-security-architecture-consultant-cryptography-quantum-security-?oga=true"
+  },
+  {
+    "title": "Information Security Solution Architect/Engineer - Cloud Security in Spain (m/f/d)",
+    "company": "Allianz",
+    "location": "Barcelona, Barcelona, Spain",
+    "country": "ES",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://careers.allianz.com/us/en/job/106464"
+  },
+  {
+    "title": "Senior Security Engineer",
+    "company": "SolveAI",
+    "location": "London",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.ashbyhq.com/solve.ai/ff92bcc5-9c74-4afd-94ec-d2a49cfcc19f/application"
+  },
+  {
+    "title": "Cloud Security Engineer (m/f)",
+    "company": "GuestWorld",
+    "location": "Porto, Portugal",
+    "country": "PT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://careers.guestworld.pt/jobs/8844140-cloud-security-engineer-m-f"
+  },
+  {
+    "title": "Medior/Senior Security Engineer",
+    "company": "TUC RAIL",
+    "location": "Brussels, Brussels Capital, be",
+    "country": "BE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.smartrecruiters.com/InfrabelNV-Prod2/744000165245609-medior-senior-security-engineer?oga=true"
+  },
+  {
+    "title": "Application Security Engineer",
+    "company": "Fin",
+    "location": "Dublin, Ireland",
+    "country": "IE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.greenhouse.io/intercom/jobs/8446044"
+  },
+  {
+    "title": "Security Engineer",
+    "company": "DICE",
+    "location": "Remote",
+    "country": "Not specified",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.eu.greenhouse.io/dicefm-careers/jobs/5048298101"
+  },
+  {
+    "title": "Security Engineer - Spain-based",
+    "company": "DICE",
+    "location": "Spain",
+    "country": "ES",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.eu.greenhouse.io/dicefm-careers/jobs/5048299101"
+  },
+  {
+    "title": "CYBERSECURITY ENGINEER H/F",
+    "company": "The Adecco Group",
+    "location": "Montpellier, Occitanie, France",
+    "country": "FR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/ZMet0N/jobs/cybersecurity-engineer-h-f_montpellier_TAG_jLJQp7a"
+  },
+  {
+    "title": "Product Cybersecurity Engineer",
+    "company": "Quest Global",
+    "location": "Spain",
+    "country": "ES",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://careers.quest-global.com/global/en/job/P-125226"
+  },
+  {
+    "title": "Sr Security Engineer",
+    "company": "Gen Digital Inc.",
+    "location": "CZE - Prague",
+    "country": "CZ",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.ashbyhq.com/gen-digital/eb425ad2-da0c-4673-97ad-1833637a0fad/application"
+  },
+  {
+    "title": "Senior Security Engineer",
+    "company": "Delivery Hero",
+    "location": "Athens, gr",
+    "country": "GR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165220269-senior-security-engineer?oga=true"
+  },
+  {
+    "title": "Security Engineer",
+    "company": "Gen Digital Inc.",
+    "location": "CZE - Prague",
+    "country": "CZ",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.ashbyhq.com/gen-digital/d07d1251-24b5-4d80-bd00-80bcfe4be460/application"
+  },
+  {
+    "title": "Senior Security Engineer, Detection and Response",
+    "company": "Docker",
+    "location": "UK Only",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Yes / Mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://weworkremotely.com/remote-jobs/docker-senior-security-engineer-detection-and-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  {
+    "title": "DevSecOps Engineer",
+    "company": "ScholarshipOwl",
+    "location": "Remote job",
+    "country": "Not specified",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://careers.scholarshipowl.com/o/devsecops-engineer/c/new"
+  },
+  {
+    "title": "Security Engineer (Mid-Level)",
+    "company": "ClearScore Technology Limited",
+    "location": "London, England, United Kingdom",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.eu.greenhouse.io/clearscoretechnologylimited/jobs/5058919101"
+  },
+  {
+    "title": "Infrastructure & Security Engineer (m/f/d)",
+    "company": "eigenblue",
+    "location": "Munich, DE",
+    "country": "DE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://eigenblue.breezy.hr/p/f0f62300654701-infrastructure-security-engineer-m-f-d"
+  },
+  {
+    "title": "Manager, Application Security",
+    "company": "Mirakl",
+    "location": "Paris, France",
+    "country": "FR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.greenhouse.io/mirakl/jobs/6279454004"
+  },
+  {
+    "title": "Cyber Security Architecture & Operations Manager",
+    "company": "Qualco Group",
+    "location": "Athens, Attica, GR",
+    "country": "GR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://apply.workable.com/j/D93B4115F1"
+  },
+  {
+    "title": "IT Network & Security Engineer (m/w/d)",
+    "company": "Hermann Pfanner Getränke GmbH",
+    "location": "Alte Landstraße 10, 6923 Lauterach, Vorarlberg, Österreich",
+    "country": "AT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://karriere.pfanner.com/jobs/69179352/IT-Network-Security-Engineer-m-w-d-/"
+  },
+  {
+    "title": "Vulnerability Management Consultant",
+    "company": "Devoteam",
+    "location": "Madrid, MD, es",
+    "country": "ES",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.smartrecruiters.com/Devoteam/744000165175569-vulnerability-management-consultant?oga=true"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "UK",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/1c622d68-a27d-49d2-bd2a-32fe0d795f53/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Spain",
+    "country": "ES",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/b6b7dd96-4764-45d6-aa9d-b8ab29a7046f/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Germany",
+    "country": "DE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/4553730c-0a9a-4db9-afdd-4d0f0d13de14/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "France",
+    "country": "FR",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/d4652ef7-2289-4c21-a6be-e06aa851eb11/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Switzerland",
+    "country": "CH",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/6a547a63-6aed-475f-a2b1-a05efb5cd482/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Ireland",
+    "country": "IE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/af86c834-b596-4b8a-aeab-9eee9b5c7097/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "country": "NL",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/9d4dea3c-5ea1-4027-80f9-9c205628bcca/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Portugal",
+    "country": "PT",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/114ba364-656c-48a2-966e-0d3321eed435/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Italy",
+    "country": "IT",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/cb62c328-7dda-474f-9601-5059812a1cbb/apply"
+  },
+  {
+    "title": "Security Engineer, Penetration Testing",
+    "company": "Jobgether",
+    "location": "Romania",
+    "country": "RO",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.lever.co/jobgether/3ac08869-c55e-4002-8474-2f5e941d75c5/apply"
+  },
+  {
+    "title": "Lead Security Engineer",
+    "company": "Future",
+    "location": "Remote",
+    "country": "Not specified",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://job-boards.greenhouse.io/future/jobs/4760737005"
   },
   {
     "title": "Senior Security Engineer",
@@ -120,6 +630,206 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/0E6cRA/jobs/information-security-engineer_brno_mfhs6mqh"
   },
   {
+    "title": "Security Architect",
+    "company": "Integrity360",
+    "location": "Dublin, Dublin, Ireland",
+    "country": "IE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://integrity360.bamboohr.com/careers/891"
+  },
+  {
+    "title": "Security Engineer",
+    "company": "Mental Health Innovations",
+    "location": "London, Greater London, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Yes / Mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://mhiuk.bamboohr.com/careers/116"
+  },
+  {
+    "title": "Microsoft 365 GCC High Security Engineer",
+    "company": "navteca",
+    "location": "Remote",
+    "country": "Not specified",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://navteca.bamboohr.com/careers/65"
+  },
+  {
+    "title": "Agentic Security Research Analyst",
+    "company": "Outerlimit Group Ltd.",
+    "location": "London, Greater London, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://outerlimitgroupltd.bamboohr.com/careers/37"
+  },
+  {
+    "title": "Cybersecurity Engineer",
+    "company": "Ascend Technologies",
+    "location": "Remote",
+    "country": "Not specified",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://teamascend.applytojob.com/apply/jobs/details/GB229I9RvD"
+  },
+  {
+    "title": "Director Security Research & Investigations Expert",
+    "company": "Mastercard",
+    "location": "Lisbon, Portugal",
+    "country": "PT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://careers.mastercard.com/us/en/job/R-295154"
+  },
+  {
+    "title": "Customer Delivery Security Architect",
+    "company": "Cisco",
+    "location": "Amsterdam, Netherlands",
+    "country": "NL",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://careers.cisco.com/global/en/job/2030677"
+  },
+  {
+    "title": "AI Security Architect",
+    "company": "PwC UK",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.pwc.co.uk/uk/en/job/778280WD"
+  },
+  {
+    "title": "Platform Security Engineer Lead",
+    "company": "PwC UK",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.pwc.co.uk/uk/en/job/778291WD"
+  },
+  {
+    "title": "Platform Security Engineer",
+    "company": "PwC UK",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.pwc.co.uk/uk/en/job/778290WD"
+  },
+  {
+    "title": "Cloud Security Engineer",
+    "company": "BRAHMA",
+    "location": "United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://jobs.jobvite.com/brahma/job/o0dbBfwJ/apply"
+  },
+  {
+    "title": "Manager, Application Security",
+    "company": "Mirakl",
+    "location": "Paris, Île-de-France, FRA",
+    "country": "FR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/manager-application-security/12831175"
+  },
+  {
+    "title": "Application Security Engineer",
+    "company": "Intercom",
+    "location": "Dublin, IRL",
+    "country": "IE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/application-security-engineer/12853987"
+  },
+  {
+    "title": "Security Engineer",
+    "company": "DICE",
+    "location": "GBR",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-engineer/12841514"
+  },
+  {
+    "title": "Cyber Security Architect",
+    "company": "Methods",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/cyber-security-architect/12855075"
+  },
+  {
+    "title": "Information Security Engineer",
+    "company": "Grouper Technology",
+    "location": "Dublin, IRL",
+    "country": "IE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/information-security-engineer/12842493"
+  },
+  {
+    "title": "Security Architect (AI & Cloud)",
+    "company": "Plain Concepts",
+    "location": "Arrasate, Gipuzkoa, Euskadi, ESP; Mondragón, Guipúzcoa, País Vasco, ESP",
+    "country": "ES",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-architect-ai-cloud/12831100"
+  },
+  {
+    "title": "Security Architect - Contract",
+    "company": "CreateFuture",
+    "location": "United Kingdom",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-architect-contract/12830553"
+  },
+  {
+    "title": "VP, Head of DevSecOps",
+    "company": "Sitetracker",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/vp-head-devsecops/12858353"
+  },
+  {
+    "title": "Security Architecture Consultant (Cryptography & Quantum Security)",
+    "company": "PA Consulting",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-architecture-consultant-cryptography-quantum-security/12874471"
+  },
+  {
     "title": "Vulnerability Management Analyst",
     "company": "Dragonfly AI",
     "location": "GBR",
@@ -130,6 +840,116 @@
     "apply_url": "https://builtin.com/job/vulnerability-management-analyst/12819420"
   },
   {
+    "title": "Security Architect - Entra ID/MS/Azure",
+    "company": "Methods",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-architect-entra-id-ms-azure/12855077"
+  },
+  {
+    "title": "Product Security Engineer",
+    "company": "Everpure",
+    "location": "Prague, CZE",
+    "country": "CZ",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/product-security-engineer/12845759"
+  },
+  {
+    "title": "Cloud Security Engineer",
+    "company": "Hastings Direct",
+    "location": "Leicester, Leicestershire, England, GBR; Bexhill, Bexhill-On-Sea, East Sussex, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/cloud-security-engineer/12842012"
+  },
+  {
+    "title": "Principal Security Engineer",
+    "company": "Hastings Direct",
+    "location": "Leicester, Leicestershire, England, GBR; Bexhill, Bexhill-On-Sea, East Sussex, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/principal-security-engineer/12842007"
+  },
+  {
+    "title": "IT Security Engineer",
+    "company": "Wordsmith AI",
+    "location": "Edinburgh, City of Edinburgh, Scotland, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/it-security-engineer/12836592"
+  },
+  {
+    "title": "Cyber Security Architecture & Operations Manager",
+    "company": "Qualco Group",
+    "location": "Athens, GRC",
+    "country": "GR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/cyber-security-architecture-operations-manager/12836384"
+  },
+  {
+    "title": "Network and Security Engineer FTC",
+    "company": "Landsec",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/network-and-security-engineer-ftc/12841763"
+  },
+  {
+    "title": "Security Engineer (Mid-Level)",
+    "company": "ClearScore",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-engineer-mid-level/12835462"
+  },
+  {
+    "title": "Product Security Specialist for Medical Devices (Cyber Security)",
+    "company": "PA Consulting",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/product-security-specialist-medical-devices-cyber-security/12874477"
+  },
+  {
+    "title": "Senior Security Engineer - Platform",
+    "company": "Spotify",
+    "location": "Stockholm, SWE; London, Greater London, England, GBR",
+    "country": "SE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-security-engineer-platform/12870622"
+  },
+  {
+    "title": "Information Security Engineer",
+    "company": "Virtu Financial",
+    "location": "Dublin, IRL",
+    "country": "IE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/information-security-engineer/12823893"
+  },
+  {
     "title": "OT Security Engineer",
     "company": "Yokogawa Electric Corporation",
     "location": "Ploiești, Prahova, ROU; Bucharest, București, ROU",
@@ -138,6 +958,166 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-04",
     "apply_url": "https://builtin.com/job/ot-security-engineer/12811029"
+  },
+  {
+    "title": "Senior Security Engineer",
+    "company": "Abound",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-security-engineer/12859018"
+  },
+  {
+    "title": "Platform Security Engineer",
+    "company": "Omnea",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/platform-security-engineer/12858395"
+  },
+  {
+    "title": "Senior Security Engineer",
+    "company": "SolveAI",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-security-engineer/12852262"
+  },
+  {
+    "title": "Senior Product Security Engineer",
+    "company": "Trainline",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-product-security-engineer/12848894"
+  },
+  {
+    "title": "Senior Cloud Security Engineer",
+    "company": "Trainline",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-cloud-security-engineer/12848765"
+  },
+  {
+    "title": "Security Architect",
+    "company": "Integrity360",
+    "location": "Dublin, IRL",
+    "country": "IE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-architect/12848172"
+  },
+  {
+    "title": "Sr. Product Security Engineer",
+    "company": "Novanta",
+    "location": "Brno, Brno-město, Jihomoravský kraj, CZE",
+    "country": "CZ",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/sr-product-security-engineer/12834532"
+  },
+  {
+    "title": "Senior Security Engineer, Detection and Response",
+    "company": "Docker, Inc",
+    "location": "Italy; Spain; Germany; Portugal; England, GBR",
+    "country": "IT",
+    "remote": "Yes",
+    "visa": "Yes / Mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-security-engineer-detection-and-response/12828965"
+  },
+  {
+    "title": "Senior Security Engineer",
+    "company": "GitGuardian, Inc.",
+    "location": "Paris, Île-de-France, FRA",
+    "country": "FR",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-security-engineer/12821517"
+  },
+  {
+    "title": "Information Security Engineer (m/f/d)",
+    "company": "Northern Data Group",
+    "location": "Frankfurt, Hessen, DEU",
+    "country": "DE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/information-security-engineer-m-f-d/12857923"
+  },
+  {
+    "title": "Senior Security Engineer (all genders)",
+    "company": "Capmo GmbH",
+    "location": "Berlin, DEU; Munich, Bayern, DEU",
+    "country": "DE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/senior-security-engineer-all-genders/12848004"
+  },
+  {
+    "title": "Security Engineer",
+    "company": "Everpure",
+    "location": "Prague, CZE",
+    "country": "CZ",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-engineer/12845765"
+  },
+  {
+    "title": "Security Risk Advisor - DevSecOps",
+    "company": "Basic-Fit",
+    "location": "Tilburg, NLD",
+    "country": "NL",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-risk-advisor-devsecops/12836395"
+  },
+  {
+    "title": "Security Architect - 12 month FTC",
+    "company": "Allwyn UK",
+    "location": "Warrington, Cheshire, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/security-architect-12-month-ftc/12832757"
+  },
+  {
+    "title": "Cloud Security Specialist",
+    "company": "Intrum",
+    "location": "Lisbon, PRT",
+    "country": "PT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/cloud-security-specialist/12832755"
+  },
+  {
+    "title": "Cloud security specialist",
+    "company": "Intrum",
+    "location": "Wrocław, Dolnośląskie, POL",
+    "country": "PL",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-04",
+    "apply_url": "https://builtin.com/job/cloud-security-specialist/12832697"
   },
   {
     "title": "Senior DevOps Engineer (Azure / Terraform / DevSecOps)",
@@ -300,6 +1280,16 @@
     "apply_url": "https://karriere.rosebikes.de/jobs/69164782/IT-Security-Engineer-m-w-d-/"
   },
   {
+    "title": "Junior Cloud Security & IAM Consultant (m/w/d) – Microsoft Azure & Entra ID",
+    "company": "Taledo GmbH",
+    "location": "Homeoffice",
+    "country": "DE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-03",
+    "apply_url": "https://taledogmbh.recruitee.com/o/junior-cloud-security-iam-consultant-mwd-microsoft-azure-entra-id/c/new"
+  },
+  {
     "title": "Security Engineer - HW",
     "company": "ICEYE",
     "location": "Espoo",
@@ -320,6 +1310,16 @@
     "apply_url": "https://apply.workable.com/j/F543FD4B74"
   },
   {
+    "title": "Offensive Security Engineer",
+    "company": "Eneba",
+    "location": "Remote",
+    "country": "LT",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-03",
+    "apply_url": "https://jobs.ashbyhq.com/eneba/5856b24b-e3a3-4ce5-831f-144c39646dd3/application"
+  },
+  {
     "title": "Senior Cyber Security Engineer",
     "company": "1GLOBAL",
     "location": "Berlin, BE, DE",
@@ -338,6 +1338,16 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-03",
     "apply_url": "https://jobs.ashbyhq.com/polarsteps/00c087bd-18a1-4f01-ad17-3c628f4f2f61/application"
+  },
+  {
+    "title": "Senior Security Engineer - Platform",
+    "company": "Spotify",
+    "location": "London",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-03",
+    "apply_url": "https://jobs.lever.co/spotify/10a095c0-ddab-4bf0-a785-95f490a016d8/apply"
   },
   {
     "title": "Security Engineer – Infrastructure & Cyber Resilience",
@@ -377,7 +1387,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-12-03",
-    "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer"
+    "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "Senior Security Engineering Manager",
@@ -450,6 +1460,16 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/dEkjeR/jobs/staff-security-engineer_ca_snqwa7m3"
   },
   {
+    "title": "Technical Program Manager (Cloud Security)",
+    "company": "CoreWeave",
+    "location": "Livingston, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-03",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/k6lvfl/jobs/technical-program-manager-cloud-security_sunnyvale_wmtantc7"
+  },
+  {
     "title": "Application Security Engineer",
     "company": "Booking.com",
     "location": "Amsterdam, Netherlands",
@@ -500,16 +1520,6 @@
     "apply_url": "https://careers.tdsynnex.com/us/en/job/R54091"
   },
   {
-    "title": "Security Engineer - HW",
-    "company": "ICEYE",
-    "location": "Espoo, FIN",
-    "country": "FI",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-03",
-    "apply_url": "https://builtin.com/job/security-engineer-hw/12770246"
-  },
-  {
     "title": "Corporate Security Engineer",
     "company": "incident.io",
     "location": "London, Greater London, England, GBR",
@@ -520,24 +1530,24 @@
     "apply_url": "https://builtin.com/job/corporate-security-engineer/12798443"
   },
   {
-    "title": "Junior Cyber-Security Engineer",
-    "company": "EUROPEAN DYNAMICS",
-    "location": "Athens, GRC",
-    "country": "GR",
-    "remote": "No",
+    "title": "Offensive Security Engineer",
+    "company": "Eneba",
+    "location": "LTU",
+    "country": "LT",
+    "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-12-03",
-    "apply_url": "https://builtin.com/job/junior-cyber-security-engineer/12766952"
+    "apply_url": "https://builtin.com/job/application-secuirty-engineer/12796859"
   },
   {
-    "title": "SITEC - Cloud Security Engineer - Stuttgart",
-    "company": "Peraton",
-    "location": "Stuttgart, Baden-Württemberg, DEU",
-    "country": "DE",
+    "title": "Security Engineer - HW",
+    "company": "ICEYE",
+    "location": "Espoo, FIN",
+    "country": "FI",
     "remote": "No",
     "visa": "Not mentioned",
     "posted_date": "2026-12-03",
-    "apply_url": "https://builtin.com/job/sitec-cloud-security-engineer-stuttgart/12397214"
+    "apply_url": "https://builtin.com/job/security-engineer-hw/12770246"
   },
   {
     "title": "Security Architect",
@@ -568,16 +1578,6 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-03",
     "apply_url": "https://builtin.com/job/sr-security-engineer-remote-europe/12784393"
-  },
-  {
-    "title": "SECURITY ARCHITECT (F/M/D)",
-    "company": "Ignitis Group",
-    "location": "Vilnius, Vilniaus apskritis, LTU",
-    "country": "LT",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-03",
-    "apply_url": "https://builtin.com/job/security-architect-f-m-d/12780797"
   },
   {
     "title": "Senior Security Engineer",
@@ -618,26 +1618,6 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-03",
     "apply_url": "https://builtin.com/job/cyber-security-engineer-zscaler/12803555"
-  },
-  {
-    "title": "Security Architect",
-    "company": "Bullish",
-    "location": "London, Greater London, England, GBR",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-03",
-    "apply_url": "https://builtin.com/job/security-architect/12789307"
-  },
-  {
-    "title": "Senior Software Cybersecurity Engineer",
-    "company": "Motorola Solutions, Inc.",
-    "location": "Uxbridge, Greater London, England, GBR; Edinburgh, City of Edinburgh, Scotland, GBR",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-03",
-    "apply_url": "https://builtin.com/job/senior-software-cybersecurity-engineer/12784668"
   },
   {
     "title": "Senior Application Security Engineer",
@@ -737,7 +1717,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-12-02",
-    "apply_url": "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer"
+    "apply_url": "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "Staff Security Vulnerability Management Engineer",
@@ -952,9 +1932,9 @@
   {
     "title": "Security Engineer",
     "company": "E2B",
-    "location": "Prague, Czech Republic",
-    "country": "CZ",
-    "remote": "No",
+    "location": "Remote - EU",
+    "country": "Not specified",
+    "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-12-02",
     "apply_url": "https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac/application"
@@ -1300,6 +2280,16 @@
     "apply_url": "https://jobs.pwc.co.uk/uk/en/job/777729WD"
   },
   {
+    "title": "Security Engineer - Purple Team specialist (W/M/X)",
+    "company": "Veepee",
+    "location": "Paris, Île-de-France, FRA",
+    "country": "FR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-02",
+    "apply_url": "https://builtin.com/job/security-engineer-purple-team-specialist-w-m-x/12750133"
+  },
+  {
     "title": "Security Engineer II - (Product Security)",
     "company": "Delivery Hero",
     "location": "Berlin, DEU",
@@ -1330,26 +2320,6 @@
     "apply_url": "https://builtin.com/job/manager-security-engineering/12726246"
   },
   {
-    "title": "Head of Product Security",
-    "company": "Zopa Bank",
-    "location": "London, Greater London, England, GBR",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-02",
-    "apply_url": "https://builtin.com/job/head-product-security/12742377"
-  },
-  {
-    "title": "Security Engineer - Purple Team specialist (W/M/X)",
-    "company": "Veepee",
-    "location": "Paris, Île-de-France, FRA",
-    "country": "FR",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-02",
-    "apply_url": "https://builtin.com/job/security-engineer-purple-team-specialist-w-m-x/12750133"
-  },
-  {
     "title": "Security Architect",
     "company": "NEC Software Solutions",
     "location": "United Kingdom",
@@ -1358,6 +2328,16 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-02",
     "apply_url": "https://builtin.com/job/security-architect/12745668"
+  },
+  {
+    "title": "Head of Product Security",
+    "company": "Zopa Bank",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-02",
+    "apply_url": "https://builtin.com/job/head-product-security/12742377"
   },
   {
     "title": "DevSecOps Engineer",
@@ -1390,16 +2370,6 @@
     "apply_url": "https://builtin.com/job/product-security-engineer/12741811"
   },
   {
-    "title": "Security Architect",
-    "company": "Kroll",
-    "location": "United Kingdom",
-    "country": "GB",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-02",
-    "apply_url": "https://builtin.com/job/security-architect/12751195"
-  },
-  {
     "title": "Information Security Engineer",
     "company": "AJ Bell",
     "location": "London, Greater London, England, GBR; Manchester, Greater Manchester, England, GBR",
@@ -1408,6 +2378,16 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-02",
     "apply_url": "https://builtin.com/job/information-security-engineer/12738969"
+  },
+  {
+    "title": "Security Architect",
+    "company": "Kroll",
+    "location": "United Kingdom",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-02",
+    "apply_url": "https://builtin.com/job/security-architect/12751195"
   },
   {
     "title": "Staff  Security Engineer",
@@ -1540,16 +2520,6 @@
     "apply_url": "https://builtin.com/job/cyber-security-staff-engineer-application-security/12737187"
   },
   {
-    "title": "Security Engineering & Technology Manager",
-    "company": "Exness",
-    "location": "Cyprus",
-    "country": "CY",
-    "remote": "Yes",
-    "visa": "Yes / Mentioned",
-    "posted_date": "2026-12-02",
-    "apply_url": "https://builtin.com/job/security-engineering-technology-manager/12741176"
-  },
-  {
     "title": "Application Security Engineer (m/f/d) in Konstanz or Berlin",
     "company": "KNIME",
     "location": "Berlin, DEU; Konstanz, Baden-Württemberg, DEU",
@@ -1637,7 +2607,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-12-01",
-    "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security"
+    "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "Cloud Cybersecurity Engineer",
@@ -1658,6 +2628,16 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-01",
     "apply_url": "https://jobs.ashbyhq.com/joko/901fe6fa-cd5d-4b1a-b83a-d8c8a7e81e01/application"
+  },
+  {
+    "title": "Security Architect",
+    "company": "Future Processing",
+    "location": "Gliwice",
+    "country": "PL",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-01",
+    "apply_url": "https://jobs.lever.co/fp/f87f35ec-e265-41b7-b790-b6b62790d98f/apply"
   },
   {
     "title": "Security Engineer, Detection and Response",
@@ -2000,16 +2980,6 @@
     "apply_url": "https://careers.tesco.com/en_GB/careers/JobDetail/Senior-Security-Engineer-Security-Testing/222094"
   },
   {
-    "title": "Linux Security Engineer",
-    "company": "Sopra Steria",
-    "location": "Flanders, BEL; Brussels, BEL",
-    "country": "BE",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-01",
-    "apply_url": "https://builtin.com/job/linux-security-engineer/12688005"
-  },
-  {
     "title": "Cloud Security Engineer",
     "company": "Playtech",
     "location": "Nicosia, CYP",
@@ -2018,6 +2988,16 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-01",
     "apply_url": "https://builtin.com/job/cloud-security-engineer/12694924"
+  },
+  {
+    "title": "Linux Security Engineer",
+    "company": "Sopra Steria",
+    "location": "Flanders, BEL; Brussels, BEL",
+    "country": "BE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-01",
+    "apply_url": "https://builtin.com/job/linux-security-engineer/12688005"
   },
   {
     "title": "Infrastructure Security Engineer",
@@ -2060,16 +3040,6 @@
     "apply_url": "https://builtin.com/job/security-engineer-threat-intelligence/12621241"
   },
   {
-    "title": "Security Engineer III - Detection & Response",
-    "company": "Primer (UK)",
-    "location": "Ireland, IRL; South Africa; United Kingdom",
-    "country": "IE",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-01",
-    "apply_url": "https://builtin.com/job/security-engineer-iii-detection-response/12692444"
-  },
-  {
     "title": "Product and Offensive Security Engineer",
     "company": "nesto",
     "location": "Canada",
@@ -2088,6 +3058,26 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-01",
     "apply_url": "https://builtin.com/job/product-manager-graph-intelligent-platform-security/12622969"
+  },
+  {
+    "title": "Security Engineer III - Detection & Response",
+    "company": "Primer (UK)",
+    "location": "Ireland, IRL; South Africa; United Kingdom",
+    "country": "IE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-01",
+    "apply_url": "https://builtin.com/job/security-engineer-iii-detection-response/12692444"
+  },
+  {
+    "title": "Cyber Security Architect – AI Security",
+    "company": "DNV",
+    "location": "Finland; Espoo, FIN",
+    "country": "FI",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-01",
+    "apply_url": "https://builtin.com/job/cyber-security-architect-ai-security/11916673"
   },
   {
     "title": "Cyber Security Engineer [26114]  (M/W/D)",
@@ -2130,16 +3120,6 @@
     "apply_url": "https://builtin.com/job/security-engineer/12645058"
   },
   {
-    "title": "Cybersecurity Engineer",
-    "company": "Creative Artists Agency",
-    "location": "London, Greater London, England, GBR",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-01",
-    "apply_url": "https://builtin.com/job/cybersecurity-engineer/11787530"
-  },
-  {
     "title": "Security Engineer",
     "company": "CV Library",
     "location": "Fleet, Hart, Hampshire, England, GBR",
@@ -2148,6 +3128,16 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-01",
     "apply_url": "https://builtin.com/job/security-engineer/12626088"
+  },
+  {
+    "title": "Cybersecurity Engineer",
+    "company": "Creative Artists Agency",
+    "location": "London, Greater London, England, GBR",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-01",
+    "apply_url": "https://builtin.com/job/cybersecurity-engineer/11787530"
   },
   {
     "title": "Senior Security Engineer",
@@ -2168,16 +3158,6 @@
     "visa": "Yes / Mentioned",
     "posted_date": "2026-12-01",
     "apply_url": "https://builtin.com/job/senior-cyber-security-architect/12673601"
-  },
-  {
-    "title": "Cyber Security Architect – AI Security",
-    "company": "DNV",
-    "location": "Finland; Espoo, FIN",
-    "country": "FI",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-01",
-    "apply_url": "https://builtin.com/job/cyber-security-architect-ai-security/11916673"
   },
   {
     "title": "WAF & DDoS Security Engineer",
@@ -2277,7 +3257,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
-    "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response"
+    "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "Security Engineer, Offensive Security",
@@ -2287,7 +3267,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
-    "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1"
+    "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "Head of Security Engineering",
@@ -2527,7 +3507,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
-    "apply_url": "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer"
+    "apply_url": "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "Senior Security Engineer, Detection & Response",
@@ -2537,7 +3517,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
-    "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-security-engineer-detection-response"
+    "apply_url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-security-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "Security Engineer, IAM",
@@ -2547,7 +3527,7 @@
     "remote": "Yes",
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
-    "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-iam"
+    "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
     "title": "AI Security Engineer",
@@ -2750,14 +3730,14 @@
     "apply_url": "https://builtin.com/job/senior-security-engineer/12611106"
   },
   {
-    "title": "Staff Cloud Security Engineer (GCP) - Engine by Starling",
-    "company": "Starling Bank",
+    "title": "Senior Platform Security Engineer",
+    "company": "Motorway",
     "location": "London, Greater London, England, GBR",
     "country": "GB",
     "remote": "No",
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
-    "apply_url": "https://builtin.com/job/staff-cloud-security-engineer-gcp-engine-starling/12603514"
+    "apply_url": "https://builtin.com/job/senior-platform-security-engineer/12600640"
   },
   {
     "title": "Application Security & DevSecOps Engineer",
@@ -2770,14 +3750,14 @@
     "apply_url": "https://builtin.com/job/application-security-devsecops-engineer/12600814"
   },
   {
-    "title": "Senior Platform Security Engineer",
-    "company": "Motorway",
+    "title": "Staff Cloud Security Engineer (GCP) - Engine by Starling",
+    "company": "Starling Bank",
     "location": "London, Greater London, England, GBR",
     "country": "GB",
     "remote": "No",
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
-    "apply_url": "https://builtin.com/job/senior-platform-security-engineer/12600640"
+    "apply_url": "https://builtin.com/job/staff-cloud-security-engineer-gcp-engine-starling/12603514"
   },
   {
     "title": "Corporate Security Engineer (Endpoint and ISG)",
@@ -2878,95 +3858,5 @@
     "visa": "Not mentioned",
     "posted_date": "2026-11-30",
     "apply_url": "https://builtin.com/job/technical-project-manager-security-engineering/12616730"
-  },
-  {
-    "title": "Platform Security Engineer",
-    "company": "Glean",
-    "location": "Anywhere in the World",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer"
-  },
-  {
-    "title": "Staff Platform Product Manager, Platform & Cloud Security",
-    "company": "Rubrik Job Board",
-    "location": "Anywhere in the World",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-platform-product-manager-platform-cloud-security"
-  },
-  {
-    "title": "Senior Security Engineer",
-    "company": "Strava",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/LJUGfg/jobs/senior-security-engineer_london_vygczxmr"
-  },
-  {
-    "title": "Senior Security Architect",
-    "company": "NTT DATA",
-    "location": "Brasov, Romania",
-    "country": "RO",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://careers.nttdata.com/global/en/job/b5346240d9f2d00"
-  },
-  {
-    "title": "Security Engineer Intern - Summer 2027",
-    "company": "DV Trading",
-    "location": "London, Greater London, England, GBR",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://builtin.com/job/security-engineer-intern-summer-2027/12596130"
-  },
-  {
-    "title": "System & AI Security Engineer",
-    "company": "Playtech",
-    "location": "Sofia, Sofia-grad, BGR",
-    "country": "BG",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://builtin.com/job/system-ai-security-engineer/12597561"
-  },
-  {
-    "title": "Principal Product Security Engineer",
-    "company": "Chainguard",
-    "location": "Canada",
-    "country": "CA",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://builtin.com/job/principal-product-security-engineer/12595977"
-  },
-  {
-    "title": "Senior Security Engineer",
-    "company": "Voodoo",
-    "location": "Paris, Île-de-France, FRA",
-    "country": "FR",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://builtin.com/job/senior-security-engineer/12597461"
-  },
-  {
-    "title": "Staff Product Security Engineer",
-    "company": "Chainguard",
-    "location": "Canada",
-    "country": "CA",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-11-29",
-    "apply_url": "https://builtin.com/job/staff-product-security-engineer/12595980"
   }
 ]
