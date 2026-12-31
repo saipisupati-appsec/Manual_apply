@@ -6,7 +6,7 @@
     "country": "RO",
     "remote": "No",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-29",
+    "posted_date": "2026-12-30",
     "apply_url": "https://orange.jobs/gb/en/job/ERC-608495-20136094"
   },
   {
@@ -16,18 +16,38 @@
     "country": "RO",
     "remote": "No",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-29",
+    "posted_date": "2026-12-30",
     "apply_url": "https://orange.jobs/gb/en/job/ERC-605585-20136094"
   },
   {
-    "title": "Application Security Auditor (M/F) - based in Spain",
-    "company": "Orange",
-    "location": "MADRID, SPAIN",
-    "country": "ES",
+    "title": "Senior Cybersecurity Engineer",
+    "company": "Proxify AB",
+    "location": "Stockholm",
+    "country": "SE",
     "remote": "Yes",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-29",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939386"
+    "posted_date": "2026-12-30",
+    "apply_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  {
+    "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
+    "company": "Proxify AB",
+    "location": "Stockholm",
+    "country": "SE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-30",
+    "apply_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  {
+    "title": "Junior DevSecOps Consultant (all genders)",
+    "company": "Orange",
+    "location": "MÜNCHEN, GERMANY",
+    "country": "DE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-30",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8235391"
   },
   {
     "title": "Senior IT Security Architect",
@@ -36,8 +56,18 @@
     "country": "SE",
     "remote": "No",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-29",
+    "posted_date": "2026-12-30",
     "apply_url": "https://orange.jobs/gb/en/job/TMT-7781492"
+  },
+  {
+    "title": "Vulnerability Management Analyst",
+    "company": "Orange",
+    "location": "MALMÖ, SWEDEN",
+    "country": "SE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-30",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8929761"
   },
   {
     "title": "Senior Application Security Auditor (M/F) - based in Spain",
@@ -46,7 +76,7 @@
     "country": "ES",
     "remote": "Yes",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-29",
+    "posted_date": "2026-12-30",
     "apply_url": "https://orange.jobs/gb/en/job/TMT-8939569"
   },
   {
@@ -56,28 +86,98 @@
     "country": "ES",
     "remote": "Yes",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-29",
+    "posted_date": "2026-12-30",
     "apply_url": "https://orange.jobs/gb/en/job/TMT-8939536"
   },
   {
-    "title": "Vulnerability Management Analyst",
+    "title": "Application Security Auditor (M/F) - based in Spain",
     "company": "Orange",
-    "location": "MALMÖ, SWEDEN",
-    "country": "SE",
-    "remote": "No",
+    "location": "MADRID, SPAIN",
+    "country": "ES",
+    "remote": "Yes",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-29",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8929761"
+    "posted_date": "2026-12-30",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939386"
   },
   {
-    "title": "Junior DevSecOps Consultant (all genders)",
-    "company": "Orange",
-    "location": "MÜNCHEN, GERMANY",
+    "title": "Junior Defensive Security Engineer",
+    "company": "Satispay",
+    "location": "Milan, Italy",
+    "country": "IT",
+    "remote": "Yes",
+    "visa": "Yes / Mentioned",
+    "posted_date": "2026-12-30",
+    "apply_url": "https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f/application"
+  },
+  {
+    "title": "Consultant DevSecOps/Application Security (w/m/x)",
+    "company": "NTT DATA",
+    "location": "Erfurt, Germany",
     "country": "DE",
     "remote": "No",
     "visa": "Not mentioned",
+    "posted_date": "2026-12-30",
+    "apply_url": "https://careers.nttdata.com/global/en/job/15d1c11d2cc6ea0"
+  },
+  {
+    "title": "Cybersecurity Engineer",
+    "company": "IRIUM Portugal",
+    "location": "Lisboa, Portugal",
+    "country": "PT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-30",
+    "apply_url": "https://iriumportugal.applytojob.com/apply/jobs/details/C2jQgIa8ok"
+  },
+  {
+    "title": "Cloud Security Engineer (DevSecOps)",
+    "company": "Bondsmith",
+    "location": "Leeds; London",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Yes / Mentioned",
     "posted_date": "2026-12-29",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8235391"
+    "apply_url": "https://job-boards.eu.greenhouse.io/bondsmith/jobs/5090258101"
+  },
+  {
+    "title": "Security Architect - Tieto Tech Consulting (m/f/d)",
+    "company": "Tieto",
+    "location": "Espoo, fi",
+    "country": "FI",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-29",
+    "apply_url": "https://jobs.smartrecruiters.com/Tieto2/744000169287179-security-architect-tieto-tech-consulting-m-f-d-?oga=true"
+  },
+  {
+    "title": "Security Engineer - Purple team",
+    "company": "Alan",
+    "location": "Anywhere in France, Belgium, Spain",
+    "country": "FR",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-29",
+    "apply_url": "https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e/application"
+  },
+  {
+    "title": "Security Engineer II",
+    "company": "Zilch",
+    "location": "Zilch UK",
+    "country": "GB",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-29",
+    "apply_url": "https://jobs.ashbyhq.com/zilch/edb8d02f-b2d0-4f16-83a8-988839556c00/application"
+  },
+  {
+    "title": "Senior Security Engineer - Detection & Response (m/f/x)",
+    "company": "FINN",
+    "location": "Europe",
+    "country": "DE",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-29",
+    "apply_url": "https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c/apply"
   },
   {
     "title": "Snr Mgr, Security Architecture & DWS",
@@ -118,6 +218,16 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-28",
     "apply_url": "https://jobs.ashbyhq.com/filigran/3b0ab24a-0827-4a93-936b-1ccd5c0c6059/application"
+  },
+  {
+    "title": "Cybersecurity Architect – Senior Expert (Automotive)",
+    "company": "Aurora Engineering AB",
+    "location": "Göteborg, Sweden",
+    "country": "SE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-28",
+    "apply_url": "https://careers.aurora-engineering.com/jobs/8949301-cybersecurity-architect-senior-expert-automotive"
   },
   {
     "title": "Sr. Application Security Engineer",
@@ -224,7 +334,7 @@
     "company": "NTT DATA",
     "location": "Brasov, Romania",
     "country": "RO",
-    "remote": "Yes",
+    "remote": "No",
     "visa": "Not mentioned",
     "posted_date": "2026-12-28",
     "apply_url": "https://careers.nttdata.com/global/en/job/b5346240d9f2d00"
@@ -298,445 +408,5 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-24",
     "apply_url": "https://join.com/companies/prostaff/jobs/17068282-senior-security-software-engineer-devsecops"
-  },
-  {
-    "title": "Senior Cloud Security Engineer",
-    "company": "Thought Machine",
-    "location": "Portugal, Lisbon",
-    "country": "PT",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.ashbyhq.com/thought-machine/32e446af-e8e2-43e0-90d0-d8cfbfcc0468/application"
-  },
-  {
-    "title": "Cloud Security Engineer",
-    "company": "Thought Machine",
-    "location": "Portugal, Lisbon",
-    "country": "PT",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.ashbyhq.com/thought-machine/5161d299-a56b-4b53-aaef-6fec78c30426/application"
-  },
-  {
-    "title": "Senior Application  Security Engineer",
-    "company": "Thought Machine",
-    "location": "Portugal, Lisbon",
-    "country": "PT",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.ashbyhq.com/thought-machine/ab2745ac-35d2-4639-a957-fefbb2b17867/application"
-  },
-  {
-    "title": "Application  Security Engineer",
-    "company": "Thought Machine",
-    "location": "Portugal, Lisbon",
-    "country": "PT",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.ashbyhq.com/thought-machine/04cb6076-8265-44d3-9aa6-5f8a2d4e371e/application"
-  },
-  {
-    "title": "Senior Product Security Architect (m/w/d)",
-    "company": "MERKUR",
-    "location": "Paul-Gauselmann-Straße 1, 32312 Lübbecke, Nordrhein-Westfalen, Deutschland",
-    "country": "DE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://gauselmann.softgarden.io/job/69491358"
-  },
-  {
-    "title": "Product Security Engineer (m/w/d)",
-    "company": "MERKUR",
-    "location": "Paul-Gauselmann-Straße 1, 32312 Lübbecke, Nordrhein-Westfalen, Deutschland",
-    "country": "DE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://gauselmann.softgarden.io/job/69491668"
-  },
-  {
-    "title": "Product Security Regulation Manager (m/w/d)",
-    "company": "MERKUR",
-    "location": "Paul-Gauselmann-Straße 1, 32312 Lübbecke, Nordrhein-Westfalen, Deutschland",
-    "country": "DE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://gauselmann.softgarden.io/job/69490448"
-  },
-  {
-    "title": "IT Security Engineer / Penetration Tester 60% - 100% (m/w/d)",
-    "company": "KastGroup GmbH",
-    "location": "Wallisellen, ZH, ch",
-    "country": "CH",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.smartrecruiters.com/KastGroupGmbH/744000168877259-it-security-engineer-penetration-tester-60-100-m-w-d-?oga=true"
-  },
-  {
-    "title": "Senior Security Engineer",
-    "company": "Permutive",
-    "location": "London, England",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.ashbyhq.com/permutive/607f3d6b-a116-4b78-95bf-47f4407b8dce/application"
-  },
-  {
-    "title": "Senior Product Security Engineer",
-    "company": "NAVANTIA UK",
-    "location": "Bristol, Avon, gb",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000168874851-senior-product-security-engineer-?oga=true"
-  },
-  {
-    "title": "Senior Security Engineer - Security Architecture & Engineering",
-    "company": "Swissquote",
-    "location": "Gland, VD, ch",
-    "country": "CH",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.smartrecruiters.com/Swissquote/744000168867233-senior-security-engineer-security-architecture-engineering?oga=true"
-  },
-  {
-    "title": "Group Information Security Engineer",
-    "company": "Printec",
-    "location": "Kifisia, Attica, GR",
-    "country": "GR",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://apply.workable.com/j/51AC07F70E"
-  },
-  {
-    "title": "Cloud Security Engineer",
-    "company": "SurePay",
-    "location": "Utrecht",
-    "country": "NL",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://job-boards.eu.greenhouse.io/surepay/jobs/5088542101"
-  },
-  {
-    "title": "Security Engineer - FR/AN",
-    "company": "NSI IT Software & Services SA",
-    "location": "Luxembourg, Luxembourg, Luxembourg",
-    "country": "LU",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://careers.nsigroup.eu/o/security-engineer-fran-3/c/new"
-  },
-  {
-    "title": "Cyber Security Engineer",
-    "company": "Cepal Hellas Financial Services S.A.",
-    "location": "Nea Smyrni, Attica, GR",
-    "country": "GR",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://apply.workable.com/j/8C38F7F497"
-  },
-  {
-    "title": "Cybersecurity Engineer",
-    "company": "SOCBOX",
-    "location": "Remote",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://socbox.bamboohr.com/careers/66"
-  },
-  {
-    "title": "VP, Privacy & Security Engineering",
-    "company": "Chess.com",
-    "location": "Remote",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://ats.rippling.com/chess/jobs/bbb1a101-75a3-4f80-984d-078e4ba128df"
-  },
-  {
-    "title": "Senior/Staff Software Engineer, Product Security",
-    "company": "Cadence Solutions",
-    "location": "Remote",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://job-boards.greenhouse.io/solutions/jobs/4738557006"
-  },
-  {
-    "title": "Security Researcher - Rapid Response",
-    "company": "Censys",
-    "location": "Remote (EMEA)",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://job-boards.greenhouse.io/censys/jobs/8999326002"
-  },
-  {
-    "title": "Enterprise Security Architect",
-    "company": "Zafin",
-    "location": "Toronto, Ottawa",
-    "country": "CA",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://job-boards.greenhouse.io/zafinlabsamericasinc/jobs/5267384007"
-  },
-  {
-    "title": "Intermediate DevSecOps Engineer",
-    "company": "Rival Technologies",
-    "location": "Vancouver, BC",
-    "country": "CA",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://job-boards.greenhouse.io/rivaltechnologies/jobs/5518886008"
-  },
-  {
-    "title": "Senior Security Engineer",
-    "company": "Unleash",
-    "location": "Not specified",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://unleash-amby.teamtailor.com/jobs/8943059-senior-security-engineer"
-  },
-  {
-    "title": "Offensive Security Engineer",
-    "company": "Conduct",
-    "location": "London, UK",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.ashbyhq.com/conduct/e51e1048-6137-4ab9-adca-3dc69eeb792e/application"
-  },
-  {
-    "title": "Security Engineer",
-    "company": "Conduct",
-    "location": "London, UK",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.ashbyhq.com/conduct/e98b3a83-6a73-48c1-91d1-fb875d8b4303/application"
-  },
-  {
-    "title": "Senior Information Security Engineer",
-    "company": "Roadie",
-    "location": "REMOTE",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Yes / Mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://job-boards.greenhouse.io/roadie/jobs/8998836002"
-  },
-  {
-    "title": "Security Engineer (m/f/d)",
-    "company": "Codesphere",
-    "location": "Munich; Karlsruhe",
-    "country": "DE",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.ashbyhq.com/codesphere/91fe39e4-989d-458b-83c4-08e0acca461f/application"
-  },
-  {
-    "title": "DevSecOps Engineer",
-    "company": "Inetum",
-    "location": "Lisbon, Lisbon, pt",
-    "country": "PT",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.smartrecruiters.com/Inetum2/744000168778337-devsecops-engineer-?oga=true"
-  },
-  {
-    "title": "Senior Cybersecurity Engineer",
-    "company": "Navro",
-    "location": "London, England, GB",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://apply.workable.com/j/6A3A0807AF"
-  },
-  {
-    "title": "Senior Cybersecurity Engineer",
-    "company": "Navro",
-    "location": "PL",
-    "country": "PL",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://apply.workable.com/j/332579F262"
-  },
-  {
-    "title": "AI & Application Security Engineer",
-    "company": "TTP",
-    "location": "Melbourn, England, gb",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.smartrecruiters.com/TTP1/744000168765920-ai-application-security-engineer?oga=true"
-  },
-  {
-    "title": "Cyber Security Engineer",
-    "company": "Ingeus",
-    "location": "Birmingham, England, gb",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.smartrecruiters.com/Ingeus1/744000168763680-cyber-security-engineer?oga=true"
-  },
-  {
-    "title": "QKD Security Engineer (all genders)",
-    "company": "Quantum Technology Laboratories GmbH",
-    "location": "Wien, AT",
-    "country": "AT",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://quantumtechnologies.career.softgarden.de/jobs/65421371/QKD-Security-Engineer-all-genders-/"
-  },
-  {
-    "title": "AI Security Architect",
-    "company": "Q-Tech",
-    "location": "Barcelona, Spain",
-    "country": "ES",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://qtech.teamtailor.com/jobs/8941166-ai-security-architect"
-  },
-  {
-    "title": "Application Security Architect",
-    "company": "Q-Tech",
-    "location": "Barcelona, Spain",
-    "country": "ES",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://qtech.teamtailor.com/jobs/8941040-application-security-architect"
-  },
-  {
-    "title": "IT Infrastructure Security Manager",
-    "company": "GREEN GENIUS",
-    "location": "Vilnius, Vilnius City Municipality, LT",
-    "country": "LT",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://apply.workable.com/j/B7541C943C"
-  },
-  {
-    "title": "Medical Device QA & Security Engineer",
-    "company": "Liva Healthcare",
-    "location": "UK, United Kingdom; København, Denmark",
-    "country": "GB",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://careers.livahealthcare.com/jobs/8940892-medical-device-qa-security-engineer"
-  },
-  {
-    "title": "Senior Security Engineer",
-    "company": "ICEYE",
-    "location": "Espoo",
-    "country": "FI",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.ashbyhq.com/iceye/b211a282-aff4-4f43-bb86-9c4aa8c454fb/application"
-  },
-  {
-    "title": "Senior Security Engineer",
-    "company": "TrueLayer",
-    "location": "United Kingdom",
-    "country": "GB",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.ashbyhq.com/truelayer/c42f53e9-2d04-480e-8fac-8b00fd7ad59c/application"
-  },
-  {
-    "title": "Devoteam Cyber Trust | Security Engineer | E-Commerce & Digital Marketplace Sector",
-    "company": "Devoteam",
-    "location": "Porto, Porto, pt",
-    "country": "PT",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://jobs.smartrecruiters.com/Devoteam/744000168728940-devoteam-cyber-trust-security-engineer-e-commerce-digital-marketplace-sector?oga=true"
-  },
-  {
-    "title": "Senior OT Cybersecurity Engineer",
-    "company": "Critical Software",
-    "location": "Portugal, PT; Lisboa, PT; Viseu, PT; Coimbra, PT; Porto, PT",
-    "country": "PT",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://critical-software.breezy.hr/p/bcacfab0c2e301-senior-ot-cybersecurity-engineer"
-  },
-  {
-    "title": "Cybersecurity Engineer",
-    "company": "Critical Software",
-    "location": "Portugal; Porto, PT; Lisbon, PT; Viseu, PT; Coimbra, PT",
-    "country": "PT",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://critical-software.breezy.hr/p/dac0ea9a19fe01-cybersecurity-engineer"
-  },
-  {
-    "title": "Security Researcher - Platforms and Tooling Manager",
-    "company": "Microsoft",
-    "location": "London, England, GB; DE",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557140431"
-  },
-  {
-    "title": "Senior Security Engineer",
-    "company": "OBDeleven",
-    "location": "Vilnius, Vilnius City Municipality, LT | Kaunas, Kaunas City Municipality, LT",
-    "country": "LT",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://apply.workable.com/j/D2E0526712"
-  },
-  {
-    "title": "IT Cybersecurity Engineer",
-    "company": "Nexer Group",
-    "location": "Ludvika, Sweden",
-    "country": "SE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-23",
-    "apply_url": "https://techtalent.nexergroup.com/jobs/8939971-it-cybersecurity-engineer"
   }
 ]
