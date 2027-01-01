@@ -1,13 +1,13 @@
 [
   {
-    "title": "Security Engineer",
-    "company": "Orange",
-    "location": "ROMANIA",
-    "country": "RO",
+    "title": "Cybersecurity Engineer (Junior)",
+    "company": "ADAPTIT",
+    "location": "Agios Stefanos, Attica, GR",
+    "country": "GR",
     "remote": "No",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
-    "apply_url": "https://orange.jobs/gb/en/job/ERC-608495-20136094"
+    "posted_date": "2026-12-31",
+    "apply_url": "https://apply.workable.com/j/DD5B74CB9A"
   },
   {
     "title": "Senior Security Engineer – Kubernetes & Cloud Native (Project Sylva)",
@@ -16,8 +16,168 @@
     "country": "RO",
     "remote": "No",
     "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
+    "posted_date": "2026-12-31",
     "apply_url": "https://orange.jobs/gb/en/job/ERC-605585-20136094"
+  },
+  {
+    "title": "Security Engineer",
+    "company": "Orange",
+    "location": "ROMANIA",
+    "country": "RO",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://orange.jobs/gb/en/job/ERC-608495-20136094"
+  },
+  {
+    "title": "Junior Cyber-Security Engineer",
+    "company": "EUROPEAN DYNAMICS",
+    "location": "Athens, Attica, GR",
+    "country": "GR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://apply.workable.com/j/D1AD94315A"
+  },
+  {
+    "title": "DevSecOps Engineer",
+    "company": "Eldorado.gg",
+    "location": "Vilnius, Lithuania",
+    "country": "LT",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://careers.eldorado.gg/jobs/8957393-devsecops-engineer"
+  },
+  {
+    "title": "Cyber Security Engineer fluent in English",
+    "company": "EUROPEAN DYNAMICS",
+    "location": "Athens, Attica, GR",
+    "country": "GR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://apply.workable.com/j/C36735C2FE"
+  },
+  {
+    "title": "Stagiaire DevSecOps (H/F) – 6 mois (Fin d’études)",
+    "company": "Y Strategie",
+    "location": "Paris, France",
+    "country": "FR",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://ystrategie.teamtailor.com/jobs/8957277-stagiaire-devsecops-h-f-6-mois-fin-d-etudes"
+  },
+  {
+    "title": "Operational Security Engineer",
+    "company": "Axians Portugal Group",
+    "location": "Lisboa, Portugal",
+    "country": "PT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://axianstechtalent.teamtailor.com/jobs/8957275-operational-security-engineer"
+  },
+  {
+    "title": "Operational Security Engineer",
+    "company": "Axians | Digital Solutions - Tech Talent",
+    "location": "Lisboa, Portugal",
+    "country": "PT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://axianstechtalent.teamtailor.com/jobs/8957275-operational-security-engineer"
+  },
+  {
+    "title": "Vulnerability Management Analyst",
+    "company": "Orange",
+    "location": "MALMÖ, SWEDEN",
+    "country": "SE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8929761"
+  },
+  {
+    "title": "Junior DevSecOps Consultant (all genders)",
+    "company": "Orange",
+    "location": "MÜNCHEN, GERMANY",
+    "country": "DE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8235391"
+  },
+  {
+    "title": "Senior Application Security Auditor (M/F) - based in Spain",
+    "company": "Orange",
+    "location": "MADRID, SPAIN",
+    "country": "ES",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939569"
+  },
+  {
+    "title": "Platform Lead / Senior DevSecOps Engineer (M/F) - based in Spain",
+    "company": "Orange",
+    "location": "MADRID, SPAIN",
+    "country": "ES",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939536"
+  },
+  {
+    "title": "Senior IT Security Architect",
+    "company": "Orange",
+    "location": "MALMÖ, SWEDEN",
+    "country": "SE",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-7781492"
+  },
+  {
+    "title": "Application Security Auditor (M/F) - based in Spain",
+    "company": "Orange",
+    "location": "MADRID, SPAIN",
+    "country": "ES",
+    "remote": "Yes",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939386"
+  },
+  {
+    "title": "Cybersecurity Engineer - Vulnerability Management",
+    "company": "Jane Street",
+    "location": "London, England, United Kingdom",
+    "country": "GB",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://www.janestreet.com/join-jane-street/apply/8633246002?gh_jid=8633246002"
+  },
+  {
+    "title": "Director Security Research & Investigations Expert",
+    "company": "Mastercard",
+    "location": "Lisbon, Portugal",
+    "country": "PT",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-31",
+    "apply_url": "https://careers.mastercard.com/us/en/job/R-295154"
+  },
+  {
+    "title": "IT Security Engineer",
+    "company": "Mintos",
+    "location": "Rīga, Latvia",
+    "country": "LV",
+    "remote": "No",
+    "visa": "Not mentioned",
+    "posted_date": "2026-12-30",
+    "apply_url": "https://mintos.teamtailor.com/jobs/8955987-it-security-engineer"
   },
   {
     "title": "Senior Cybersecurity Engineer",
@@ -38,66 +198,6 @@
     "visa": "Not mentioned",
     "posted_date": "2026-12-30",
     "apply_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-  },
-  {
-    "title": "Junior DevSecOps Consultant (all genders)",
-    "company": "Orange",
-    "location": "MÜNCHEN, GERMANY",
-    "country": "DE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8235391"
-  },
-  {
-    "title": "Senior IT Security Architect",
-    "company": "Orange",
-    "location": "MALMÖ, SWEDEN",
-    "country": "SE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-7781492"
-  },
-  {
-    "title": "Vulnerability Management Analyst",
-    "company": "Orange",
-    "location": "MALMÖ, SWEDEN",
-    "country": "SE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8929761"
-  },
-  {
-    "title": "Senior Application Security Auditor (M/F) - based in Spain",
-    "company": "Orange",
-    "location": "MADRID, SPAIN",
-    "country": "ES",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939569"
-  },
-  {
-    "title": "Platform Lead / Senior DevSecOps Engineer (M/F) - based in Spain",
-    "company": "Orange",
-    "location": "MADRID, SPAIN",
-    "country": "ES",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939536"
-  },
-  {
-    "title": "Application Security Auditor (M/F) - based in Spain",
-    "company": "Orange",
-    "location": "MADRID, SPAIN",
-    "country": "ES",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-30",
-    "apply_url": "https://orange.jobs/gb/en/job/TMT-8939386"
   },
   {
     "title": "Junior Defensive Security Engineer",
@@ -290,6 +390,16 @@
     "apply_url": "https://jobs.ashbyhq.com/manychat/8dd39200-1e2f-4bb5-af66-8d0bb8907cf1/application"
   },
   {
+    "title": "AI Security Engineer",
+    "company": "NoxBastion",
+    "location": "Toronto",
+    "country": "CA",
+    "remote": "Yes",
+    "visa": "Yes / Mentioned",
+    "posted_date": "2026-12-28",
+    "apply_url": "https://wellfound.com/jobs/5434346-ai-security-engineer"
+  },
+  {
     "title": "Application Security Engineer",
     "company": "Verifone",
     "location": "London, England, United Kingdom",
@@ -348,65 +458,5 @@
     "visa": "Yes / Mentioned",
     "posted_date": "2026-12-27",
     "apply_url": "https://jobs.ashbyhq.com/plasma/e0ced930-15a1-4171-99e8-2ad783d0c2e5/application"
-  },
-  {
-    "title": "Senior Security Engineer, Proactive Security",
-    "company": "Deliveroo",
-    "location": "London, United Kingdom - Deliveroo",
-    "country": "GB",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8512600"
-  },
-  {
-    "title": "Senior Cybersecurity Architect",
-    "company": "Quadbridge",
-    "location": "Kitchener, ON; Montreal, QC",
-    "country": "CA",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://job-boards.greenhouse.io/quadbridge/jobs/4566286009"
-  },
-  {
-    "title": "IT Security Architect (all genders) Microsoft Sentinel & Defender",
-    "company": "DATAGROUP SE",
-    "location": "Nürnberg, Bayern, Deutschland",
-    "country": "DE",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://datagroup.softgarden.io/job/68286038"
-  },
-  {
-    "title": "Senior Software Engineer - Platform Security",
-    "company": "Uber",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://jobs.uber.com/en/jobs/306839/"
-  },
-  {
-    "title": "Evergreen - Senior DevSecOps Engineer",
-    "company": "Pluribus Digital",
-    "location": "Remote",
-    "country": "Not specified",
-    "remote": "Yes",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://pluribusdigital.com/join/openings?gh_jid=8240998003"
-  },
-  {
-    "title": "Senior Security Software Engineer / DevSecOps",
-    "company": "PROSTAFF Schweiz GmbH",
-    "location": "Zürich, Switzerland",
-    "country": "CH",
-    "remote": "No",
-    "visa": "Not mentioned",
-    "posted_date": "2026-12-24",
-    "apply_url": "https://join.com/companies/prostaff/jobs/17068282-senior-security-software-engineer-devsecops"
   }
 ]
